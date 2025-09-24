@@ -1,0 +1,30 @@
+/* Page-specific styles */
+.main {
+    padding: 24px 0;
+}
+
+.page-title {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 6px 0 18px;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+/* Responsive styles */
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}

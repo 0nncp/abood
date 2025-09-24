@@ -1,0 +1,11 @@
+# MidsTopUp (Demo)
+- متجر شحن ألعاب شبيه بموقع midsbuy (تصميم تعليمي فقط).
+- كل صفحة لها ملف CSS منفصل (ضمن مجلد css/).
+- تم استخدام Bootstrap + jQuery + Font Awesome عبر CDN.
+- تم تضمين:
+  - Carousel كبانر (يمكن استبداله بـ WowSlider إذا أردت).
+  - Toast Notification (Bootstrap Toast).
+  - Modal يتم تحميل محتواه عبر AJAX من ملف data/products.json.
+  - صفحات إنشاء حساب وتسجيل الدخول مع تحقق من صحة البيانات.
+  - Grid/Flexbox + Media Queries لجعل الصفحات متجاوبة.
+- لتشغيل المشروع: افتح ملف index.html في المتصفح مباشرة.

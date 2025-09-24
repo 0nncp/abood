@@ -1,0 +1,67 @@
+{
+  "pubg": [
+    {
+      "sku": "pubg-60",
+      "title": "60 UC",
+      "price": 2.0,
+      "popular": true
+    },
+    {
+      "sku": "pubg-325",
+      "title": "325 UC",
+      "price": 9.5
+    },
+    {
+      "sku": "pubg-660",
+      "title": "660 UC",
+      "price": 18.0,
+      "popular": true
+    },
+    {
+      "sku": "pubg-1800",
+      "title": "1800 UC",
+      "price": 45.0
+    }
+  ],
+  "freefire": [
+    {
+      "sku": "ff-100",
+      "title": "100 Diamonds",
+      "price": 1.8,
+      "popular": true
+    },
+    {
+      "sku": "ff-310",
+      "title": "310 Diamonds",
+      "price": 5.0
+    },
+    {
+      "sku": "ff-520",
+      "title": "520 Diamonds",
+      "price": 8.5,
+      "popular": true
+    },
+    {
+      "sku": "ff-1060",
+      "title": "1060 Diamonds",
+      "price": 16.5
+    }
+  ],
+  "other": [
+    {
+      "sku": "gi-300",
+      "title": "Genshin 300 Crystals",
+      "price": 4.0
+    },
+    {
+      "sku": "codm-80",
+      "title": "CODM 80 CP",
+      "price": 1.5
+    },
+    {
+      "sku": "mlbb-86",
+      "title": "MLBB 86 Diamonds",
+      "price": 1.3
+    }
+  ]
+}
